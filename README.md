@@ -1,8 +1,8 @@
 # Assignment 2: Document Similarity using MapReduce
 
-**Name:** Swetha Pavuluri
+**Name:** Chirra Dhanush Reddy
 
-**Student ID:** 801421981
+**Student ID:** 801425031
 
 ## Approach and Implementation
 
